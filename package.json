@@ -1,0 +1,24 @@
+{
+  "name": "ecora-e2e-tests",
+  "version": "1.0.0",
+  "description": "Pruebas End-To-End para la WebApp de Ecora.",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DiegoCS06/ecora-e2e-tests.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/DiegoCS06/ecora-e2e-tests/issues"
+  },
+  "homepage": "https://github.com/DiegoCS06/ecora-e2e-tests#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11",
+    "dotenv": "^18.0.10"
+  }
+}
