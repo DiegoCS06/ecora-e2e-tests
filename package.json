@@ -3,10 +3,13 @@
   "version": "1.0.0",
   "description": "Pruebas End-To-End para la WebApp de Ecora.",
   "main": "index.js",
-  "scripts": {},
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/DiegoCS06/ecora-e2e-tests.git"
+  "scripts": {
+    "test": "playwright test --grep-invert @defecto",
+    "test:catalogo": "playwright test tests/catalogo.spec.js",
+    "test:carrito": "playwright test tests/carrito.spec.js",
+    "test:defectos": "playwright test --grep @defecto",
+    "datos:productos": "node utils/generarProductos.js",
+    "reporte": "playwright show-report"
   },
   "keywords": [],
   "author": "",
