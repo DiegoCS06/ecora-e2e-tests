@@ -1,0 +1,47 @@
+{
+  "registroValido": { "nombre": "E2E Usuario", "contrasenna": "Prueba2026!" },
+
+  "loginContrasennaIncorrecta": [
+    { "titulo": "contraseña incorrecta", "contrasenna": "Incorrecta2026!", "mensaje": "Credenciales inválidas" },
+    { "titulo": "otra contraseña incorrecta", "contrasenna": "OtraClave2026!", "mensaje": "Credenciales inválidas" }
+  ],
+
+  "loginValidaciones": [
+    { "titulo": "campos vacíos", "correo": "", "contrasenna": "",
+      "errores": ["El correo electrónico es obligatorio.", "La contraseña es obligatoria."] },
+    { "titulo": "solo correo vacío", "correo": "", "contrasenna": "Prueba2026!",
+      "errores": ["El correo electrónico es obligatorio."] },
+    { "titulo": "solo contraseña vacía", "correo": "alguien@example.com", "contrasenna": "",
+      "errores": ["La contraseña es obligatoria."] },
+    { "titulo": "correo sin formato", "correo": "correo-sin-arroba", "contrasenna": "Prueba2026!",
+      "errores": ["Ingrese un correo electrónico válido."] }
+  ],
+
+  "registroValidaciones": [
+    { "titulo": "todos los campos vacíos",
+      "datos": { "nombre": "", "correo": "", "contrasenna": "", "confirmar": "" },
+      "errores": ["El nombre completo es obligatorio.", "El correo electrónico es obligatorio.",
+                  "La contraseña es obligatoria.", "Debe confirmar la contraseña."] },
+    { "titulo": "nombre demasiado corto",
+      "datos": { "nombre": "Al", "correo": "alguien@example.com", "contrasenna": "Prueba2026!", "confirmar": "Prueba2026!" },
+      "errores": ["El nombre debe tener al menos 3 caracteres."] },
+    { "titulo": "correo sin formato",
+      "datos": { "nombre": "Ana Prueba", "correo": "correo-sin-arroba", "contrasenna": "Prueba2026!", "confirmar": "Prueba2026!" },
+      "errores": ["Ingrese un correo electrónico válido."] },
+    { "titulo": "contraseña corta",
+      "datos": { "nombre": "Ana Prueba", "correo": "alguien@example.com", "contrasenna": "Ab1", "confirmar": "Ab1" },
+      "errores": ["La contraseña debe tener al menos 8 caracteres."] },
+    { "titulo": "contraseña sin mayúscula",
+      "datos": { "nombre": "Ana Prueba", "correo": "alguien@example.com", "contrasenna": "prueba2026!", "confirmar": "prueba2026!" },
+      "errores": ["La contraseña debe contener al menos una letra mayúscula."] },
+    { "titulo": "contraseña sin minúscula",
+      "datos": { "nombre": "Ana Prueba", "correo": "alguien@example.com", "contrasenna": "PRUEBA2026!", "confirmar": "PRUEBA2026!" },
+      "errores": ["La contraseña debe contener al menos una letra minúscula."] },
+    { "titulo": "contraseña sin número",
+      "datos": { "nombre": "Ana Prueba", "correo": "alguien@example.com", "contrasenna": "PruebaClave!", "confirmar": "PruebaClave!" },
+      "errores": ["La contraseña debe contener al menos un número."] },
+    { "titulo": "las contraseñas no coinciden",
+      "datos": { "nombre": "Ana Prueba", "correo": "alguien@example.com", "contrasenna": "Prueba2026!", "confirmar": "Otra2026!x" },
+      "errores": ["Las contraseñas no coinciden."] }
+  ]
+}
