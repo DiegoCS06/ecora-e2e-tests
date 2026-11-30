@@ -1,0 +1,13 @@
+{
+    "producto": {
+        "producto": "Conjunto Accesorios 'For Him'",
+        "talla": "Unique",
+        "cantidad": 1
+    },
+    "pago": {
+        "numero": "4111111111111111",
+        "vencimiento": "12/30",
+        "cvv": "123"
+    },
+    "totalEsperado": 14000
+}

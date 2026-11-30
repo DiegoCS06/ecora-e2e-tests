@@ -1,0 +1,21 @@
+{
+    "invalidos": [
+        {
+            "id": "ORD-06-A",
+            "descripcion": "rechaza un correo vacío",
+            "correo": "",
+            "mensaje": "Por favor ingresá tu correo electrónico."
+        },
+        {
+            "id": "ORD-06-B",
+            "descripcion": "rechaza un correo con formato inválido",
+            "correo": "1234",
+            "mensaje": "El correo ingresado no es válido."
+        }
+    ],
+    "valido": {
+        "id": "ORD-06-C",
+        "descripcion": "permite suscribirse con un correo válido",
+        "mensaje": "¡Gracias por unirte! Pronto recibirás noticias de Ecora."
+    }
+}

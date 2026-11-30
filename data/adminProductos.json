@@ -1,0 +1,17 @@
+{
+    "producto": {
+        "nombre": "E2E-Carlos-Camisa",
+        "categoria": "Hombre - Camisetas",
+        "precio": 15000,
+        "inventario": 5,
+        "imagen": "/productos/hombre_camisa_1.jpg",
+        "tallas": [
+            "S",
+            "M",
+            "L"
+        ],
+        "descripcion": "Camisa creada por una prueba automatizada del panel administrativo."
+    },
+    "mensajeRegistro": "El producto fue registrado correctamente.",
+    "precioVisible": "CRC 15 000"
+}

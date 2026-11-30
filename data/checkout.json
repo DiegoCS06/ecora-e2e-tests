@@ -1,0 +1,47 @@
+{
+    "producto": {
+        "producto": "Conjunto Accesorios 'For Him'",
+        "talla": "Unique",
+        "cantidad": 1
+    },
+    "invalidos": [
+        {
+            "id": "ORD-02-A",
+            "descripcion": "rechaza el pago con todos los campos vacíos",
+            "datos": {
+                "numero": "",
+                "vencimiento": "",
+                "cvv": ""
+            },
+            "errores": [
+                "El número de tarjeta es requerido.",
+                "La fecha de vencimiento es requerida.",
+                "El CVV es requerido."
+            ]
+        },
+        {
+            "id": "ORD-02-B",
+            "descripcion": "rechaza una tarjeta con cantidad insuficiente de dígitos",
+            "datos": {
+                "numero": "4111",
+                "vencimiento": "12/30",
+                "cvv": "123"
+            },
+            "errores": [
+                "La tarjeta debe tener 16 dígitos."
+            ]
+        },
+        {
+            "id": "ORD-02-C",
+            "descripcion": "rechaza una tarjeta vencida",
+            "datos": {
+                "numero": "4111111111111111",
+                "vencimiento": "01/20",
+                "cvv": "123"
+            },
+            "errores": [
+                "La tarjeta está vencida."
+            ]
+        }
+    ]
+}

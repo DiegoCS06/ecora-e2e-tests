@@ -1,0 +1,66 @@
+{
+  "catalogo": [
+    {
+      "nombre": "Conjunto Accesorios 'For Him'",
+      "precio": "CRC 14 000",
+      "precioNumero": 14000,
+      "tallas": [
+        "Unique"
+      ]
+    },
+    {
+      "nombre": "Set collares tropicales",
+      "precio": "CRC 16,000",
+      "precioNumero": 16000,
+      "tallas": [
+        "Unique"
+      ]
+    },
+    {
+      "nombre": "Camisa 'Kanagawa'",
+      "precio": "CRC 20,000",
+      "precioNumero": 20000,
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "nombre": "Camisa 'Hana'",
+      "precio": "CRC 25,000",
+      "precioNumero": 25000,
+      "tallas": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ]
+    },
+    {
+      "nombre": "Gorra 'Major Head Trauma'",
+      "precio": "CRC 12,000",
+      "precioNumero": 12000,
+      "tallas": [
+        "Unique"
+      ]
+    },
+    {
+      "nombre": "Gorra estilo militar washed",
+      "precio": "CRC 16,000",
+      "precioNumero": 16000,
+      "tallas": [
+        "Unique"
+      ]
+    }
+  ],
+  "busqueda": {
+    "textoSinResultados": "zzzz-producto-inexistente",
+    "mensajeSinResultados": "No se encontraron productos con esos filtros."
+  }
+}
