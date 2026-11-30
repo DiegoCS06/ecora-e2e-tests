@@ -7,6 +7,10 @@ import { CatalogoSection } from '../pages/CatalogoSection.js';
 import { ProductoModal } from '../pages/ProductoModal.js';
 import { CarritoPanel } from '../pages/CarritoPanel.js';
 import { ColeccionModal } from '../pages/ColeccionModal.js';
+import { CheckoutPage } from '../pages/CheckoutPage.js';
+import { FacturaPage } from '../pages/FacturaPage.js';
+import { PedidosModal } from '../pages/PedidosModal.js';
+import { AdminPanelPage } from '../pages/AdminPanelPage.js';
 
 export const test = base.extend({
   header: async ({ page }, use) => {
@@ -32,6 +36,18 @@ export const test = base.extend({
   },
   coleccion: async ({ page }, use) => {
     await use(new ColeccionModal(page));
+  },
+  checkout: async ({ page }, use) => {
+    await use(new CheckoutPage(page));
+  },
+  factura: async ({ page }, use) => {
+    await use(new FacturaPage(page));
+  },
+  pedidos: async ({ page }, use) => {
+    await use(new PedidosModal(page));
+  },
+  adminPanel: async ({ page }, use) => {
+    await use(new AdminPanelPage(page));
   },
 });
 
